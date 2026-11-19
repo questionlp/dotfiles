@@ -181,6 +181,11 @@ fi
 
 # zsh Functions
 if [[ -d "${ZDOTDIR:-~}/.zsh_functions" ]]; then
-	fpath+=${ZDOTDIR:-~}/.zsh_functions
+    fpath+=${ZDOTDIR:-~}/.zsh_functions
 fi
 
+# Custom OpenSSL 3.5 Configure Options for Python and Ruby
+if [[ -d "$HOME/.local/openssl-3.5" ]]; then
+    export PYTHON_CONFIGURE_OPTS="--with-openssl-dir=$HOME/.local/openssl-3.5"
+    export RUBY_CONFIGURE_OPTS="--with-openssl-dir=$HOME/.local/openssl-3.5"
+fi
