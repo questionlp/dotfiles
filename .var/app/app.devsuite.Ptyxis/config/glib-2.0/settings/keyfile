@@ -1,0 +1,18 @@
+[org/gnome/Ptyxis]
+default-columns=uint32 110
+default-profile-uuid='5383500fa80bdb5172e5123d6903e557'
+default-rows=uint32 50
+font-name='Berkeley Mono 11'
+interface-style='system'
+profile-uuids=['5383500fa80bdb5172e5123d6903e557']
+restore-session=false
+restore-window-size=false
+scrollbar-policy='system'
+use-system-font=false
+window-size=(110, 50)
+
+[org/gnome/Ptyxis/Profiles/5383500fa80bdb5172e5123d6903e557]
+login-shell=true
+opacity=0.92000000000000004
+palette='purple90peter'
+preserve-directory='safe'
