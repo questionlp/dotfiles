@@ -186,6 +186,6 @@ fi
 
 # Custom OpenSSL 3.5 Configure Options for Python and Ruby
 if [[ -d "$HOME/.local/openssl-3.5" ]]; then
-    export PYTHON_CONFIGURE_OPTS="--with-openssl-dir=$HOME/.local/openssl-3.5"
+    export PYTHON_CONFIGURE_OPTS="--with-openssl-dir=$HOME/.local/openssl-3.5 --with-openssl-rpath=auto"
     export RUBY_CONFIGURE_OPTS="--with-openssl-dir=$HOME/.local/openssl-3.5"
 fi
