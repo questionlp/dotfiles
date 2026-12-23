@@ -1,20 +1,29 @@
 # yt-dlp Aliases
-# Includes thumbnail and subtitles, avoid AV01
-alias yt="yt-dlp --write-thumbnail -f '(bv*+ba/b)[vcodec!*=av01]' --convert-thumbnail jpg --sub-lang en-orig,en-US,en-GB --write-auto-sub --write-sub --sub-format srt/vtt/best"
+# No cookies, includes thumbnail and subtitles, avoid AV01
+alias ytnc="yt-dlp --write-thumbnail -f '(bv*+ba/b)[vcodec!*=av01]' --convert-thumbnail jpg --sub-lang en-orig,en-US,en-GB,en --write-auto-sub --write-sub --sub-format srt/vtt/best"
+
+# No cookies, no cookies, includes thumbnail and subtitles, avoid AV01
+alias ytncnp="yt-dlp --write-thumbnail -f '(bv*+ba/b)[vcodec!*=av01]' --convert-thumbnail jpg --sub-lang en-orig,en-US,en-GB,en --write-auto-sub --write-sub --sub-format srt/vtt/best"
 
 # Uses cookies, includes thumbnail and subtitles, avoid AV01
+alias yt="yt-dlp --cookies-from-browser firefox --write-thumbnail -f '(bv*+ba/b)[vcodec!*=av01]' --convert-thumbnail jpg --sub-lang en-orig,en-US,en-GB,en --write-auto-sub --write-sub --sub-format srt/vtt/best"
+
+# Uses cookies, no cookies, includes thumbnail and subtitles, avoid AV01
+alias ytnp="yt-dlp --cookies-from-browser firefox --write-thumbnail -f '(bv*+ba/b)[vcodec!*=av01]' --convert-thumbnail jpg --sub-lang en-orig,en-US,en-GB,en --write-auto-sub --write-sub --sub-format srt/vtt/best"
+
+# Uses cookies, includes thumbnail and subtitles, avoid AV01 and en subtitle
 alias ytyt="yt-dlp --cookies-from-browser firefox --write-thumbnail -f '(bv*+ba/b)[vcodec!*=av01]' --convert-thumbnail jpg --sub-lang en-orig,en-US,en-GB --write-auto-sub --write-sub --sub-format srt/vtt/best"
 
 # Old PBS videos, uses cookies, includes thumbnail and subtitles
-alias ytop="yt-dlp --cookies-from-browser firefox --write-thumbnail --convert-thumbnail jpg --sub-lang en-orig,en-US,en-GB --write-auto-sub --write-sub --sub-format srt/vtt/best"
+alias ytop="yt-dlp --cookies-from-browser firefox --write-thumbnail --convert-thumbnail jpg --sub-lang en-orig,en-US,en-GB,en --write-auto-sub --write-sub --sub-format srt/vtt/best"
 
-# Uses cookies, no playlist, includes thumbnail and subtitles, avoid AV01
+# Uses cookies, no playlist, includes thumbnail and subtitles, avoid AV01 and en subtitle
 alias ytytnp="yt-dlp --cookies-from-browser firefox --no-playlist --write-thumbnail -f '(bv*+ba/b)[vcodec!*=av01]' --convert-thumbnail jpg --sub-lang en-orig,en-US,en-GB --write-auto-sub --write-sub --sub-format srt/vtt/best"
 
-# Includes date in name, uses cookies, includes thumbnail and subtitles, avoid AV01
+# Includes date in name, uses cookies, includes thumbnail and subtitles, avoid AV01 and en subtitle
 alias ytec="yt-dlp --cookies-from-browser firefox -o '%(upload_date)s - %(title)s [%(id)s].%(ext)s' --write-thumbnail -f '(bv*+ba/b)[vcodec!*=av01]' --convert-thumbnail jpg --sub-lang en-orig,en-US,en-GB --write-auto-sub --write-sub --sub-format srt/vtt/best"
 
-# Includes date in name, uses cookies, no playlist, includes thumbnail and subtitles, avoid AV01
+# Includes date in name, uses cookies, no playlist, includes thumbnail and subtitles, avoid AV01 and en subtitle
 alias ytecnp="yt-dlp --cookies-from-browser firefox --no-playlist -o '%(upload_date)s - %(title)s [%(id)s].%(ext)s' --write-thumbnail -f '(bv*+ba/b)[vcodec!*=av01]' --convert-thumbnail jpg --sub-lang en-orig,en-US,en-GB --write-auto-sub --write-sub --sub-format srt/vtt/best"
 
 # Newer PBS videos, uses cookies, includes thumbnail and subtitles
